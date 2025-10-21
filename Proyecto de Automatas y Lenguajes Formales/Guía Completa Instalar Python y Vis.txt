@@ -1,0 +1,37 @@
+Guía Completa: Instalar Python y Visual Studio Code
+Paso 1: Instalar Python
+Descargar Python
+
+Ve a la página oficial: python.org/downloads
+Haz clic en el botón amarillo "Download Python" (descargará la versión más reciente)
+Espera a que termine la descarga
+
+Instalar Python
+
+Ejecuta el archivo descargado (por ejemplo: python-3.12.x-amd64.exe)
+MUY IMPORTANTE: Antes de hacer clic en "Install Now", marca la casilla que dice:
+ "Add python.exe to PATH" (en la parte inferior de la ventana)
+
+
+Haz clic en "Install Now"
+Espera a que termine la instalación
+Haz clic en "Close" cuando termine
+
+Verificar la instalación de Python
+
+Abre PowerShell:
+
+Presiona Windows + X
+Selecciona "Windows PowerShell" o "Terminal"
+
+
+Escribe el siguiente comando y presiona Enter:
+
+powershell   python --version
+
+Deberías ver algo como: Python 3.12.0
+Si aparece un error, prueba con:
+
+powershell   py --versión
+
+y coloca en la terminal regex_searcher.py o grammar_generator.py para ver la interfaz y poder usar el programa.
